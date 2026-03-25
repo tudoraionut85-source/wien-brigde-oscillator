@@ -1,0 +1,96 @@
+
+**** 11/21/25 19:42:55 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_diagrama_bode"  [ c:\orcad bun\prcef_tudora_ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_diagrama_bo
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "sim_diagrama_bode.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tudora_ionut_ow-PSpiceFiles/TUDORA_IONUT_OW.lib" 
+.LIB "c:/users/tudixlidia/downloads/nss30101lt1g (2).lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bc846b.lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bc856b.lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bzx84c5v1.lib" 
+* From [PSPICE NETLIST] section of C:\Users\tudixlidia\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC DEC 1000 1 100Meg
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TUDORA_IONUT_OW
+Q_Q1         N00192 N00137 N58881 QBC856B 
+Q_Q2         N00137 N00137 N00121 QBC856B 
+Q_Q3         N00192 0 N00241 QBC846B 
+Q_Q4         N00137 N61120 N00254 QBC846B 
+R_R3         N00241 N00371  100 TC=0,0 
+R_R4         N00371 N00254  100 TC=0,0 
+Q_Q5         N00387 N00387 N00781 QBC846B 
+Q_Q6         N00371 N00387 N05691 QBC846B 
+R_R5         0 N00387  3.9k TC=0,0 
+R_R6         N00839 N00781  150 TC=0,0 
+R_R7         N00839 N05691  150 TC=0,0 
+Q_Q7         N01185 N00192 N01402 QBC856B 
+C_C1         N00192 N01185  100p  TC=0,0 
+X_D3         N00109 N01402 awb1n4148 PARAMS:                
+Q_Q8         N00109 N01185 N01038 QBC846B 
+Q_Q9         N01038 N00387 N02097 QBC846B 
+Q_Q10         N01185 N00387 N02079 QBC846B 
+R_R11         N00839 N02097  22 TC=0,0 
+V_V1         N00109 0 5
+V_V2         0 N00839 5
+R_R14         0 N02687  1k TC=0,0 
+R_R16         0 N03010  1k TC=0,0 
+R_R17         0 N03010  1k TC=0,0 
+R_R18         0 N02687  1k TC=0,0 
+C_C2         0 N03665  2.2n  TC=0,0 
+X_R23         N36421 N36421 N33100 POT PARAMS: SET=0.25 VALUE=10k
+X_R24         0 0 N04319 POT PARAMS: SET=0.25 VALUE=10k
+X_D6         N01038 N01038 awb1n4148 PARAMS:                
+X_D7         N01038 N01038 awb1n4148 PARAMS:                
+C_C3         N42773 N36421  2.2n  TC=0,0 
+X_R27         0 0 N00863 POT PARAMS: SET=0.025 VALUE=10k
+R_R30         N42250 N277870  15k TC=0,0 
+R_R31         N277870 N01038  10k TC=0,0 
+R_R42         N42246 N42250  15k TC=0,0 
+R_R43         0 N42246  10k TC=0,0 
+X_D8         N00109 N02687 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+X_D9         N03010 N00839 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+R_R44         N00839 N02079  82 TC=0,0 
+R_R45         N00863 N01038  2.7k TC=0,0 
+R_R46         N00863 N01038  2.7k TC=0,0 
+R_R47         N01038 N01038  2.2k TC=0,0 
+R_R48         N00121 N00109  220 TC=0,0 
+R_R49         N58881 N00109  220 TC=0,0 
+R_R50         N03665 N33100  910 TC=0,0 
+R_R51         N04319 N03665  910 TC=0,0 
+V_V4         N61265 0 DC 0Vdc AC 1Vac 
+L_L1         N61120 N00863  10T  
+C_C4         N61265 N61120  10T  TC=0,0 
+
+**** RESUMING sim_diagrama_bode.cir ****
+.END
+
+ERROR(ORPSIM-15141): Less than 2 connections at node N42773.
+
+ERROR(ORPSIM-15142): Node N42773 is floating
+

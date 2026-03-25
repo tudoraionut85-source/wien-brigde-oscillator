@@ -1,0 +1,242 @@
+
+**** 11/21/25 19:46:28 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_diagrama_bode"  [ c:\orcad bun\prcef_tudora_ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_diagrama_bo
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "sim_diagrama_bode.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tudora_ionut_ow-PSpiceFiles/TUDORA_IONUT_OW.lib" 
+.LIB "c:/users/tudixlidia/downloads/nss30101lt1g (2).lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bc846b.lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bc856b.lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bzx84c5v1.lib" 
+* From [PSPICE NETLIST] section of C:\Users\tudixlidia\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC DEC 1000 1 100Meg
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TUDORA_IONUT_OW
+Q_Q1         N00192 N00137 N58881 QBC856B 
+Q_Q2         N00137 N00137 N00121 QBC856B 
+Q_Q3         N00192 0 N00241 QBC846B 
+Q_Q4         N00137 N61120 N00254 QBC846B 
+R_R3         N00241 N00371  100 TC=0,0 
+R_R4         N00371 N00254  100 TC=0,0 
+Q_Q5         N00387 N00387 N00781 QBC846B 
+Q_Q6         N00371 N00387 N05691 QBC846B 
+R_R5         0 N00387  3.9k TC=0,0 
+R_R6         N00839 N00781  150 TC=0,0 
+R_R7         N00839 N05691  150 TC=0,0 
+Q_Q7         N01185 N00192 N01402 QBC856B 
+C_C1         N00192 N01185  4.7p  TC=0,0 
+X_D3         N00109 N01402 awb1n4148 PARAMS:                
+Q_Q8         N00109 N01185 N01038 QBC846B 
+Q_Q9         N01038 N00387 N02097 QBC846B 
+Q_Q10         N01185 N00387 N02079 QBC846B 
+R_R11         N00839 N02097  22 TC=0,0 
+V_V1         N00109 0 5
+V_V2         0 N00839 5
+R_R14         0 N02687  1k TC=0,0 
+R_R16         0 N03010  1k TC=0,0 
+R_R17         0 N03010  1k TC=0,0 
+R_R18         0 N02687  1k TC=0,0 
+C_C2         0 0  2.2n  TC=0,0 
+X_R23         N36421 N36421 N33100 POT PARAMS: SET=0.25 VALUE=10k
+X_R24         0 0 N04319 POT PARAMS: SET=0.25 VALUE=10k
+X_D6         N01038 N01038 awb1n4148 PARAMS:                
+X_D7         N01038 N01038 awb1n4148 PARAMS:                
+C_C3         0 N36421  2.2n  TC=0,0 
+X_R27         0 0 N00863 POT PARAMS: SET=0.025 VALUE=10k
+R_R30         N42250 N277870  15k TC=0,0 
+R_R31         N277870 N01038  10k TC=0,0 
+R_R42         N42246 N42250  15k TC=0,0 
+R_R43         0 N42246  10k TC=0,0 
+X_D8         N00109 N02687 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+X_D9         N03010 N00839 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+R_R44         N00839 N02079  82 TC=0,0 
+R_R45         N00863 N01038  2.7k TC=0,0 
+R_R46         N00863 N01038  2.7k TC=0,0 
+R_R47         N01038 N01038  2.2k TC=0,0 
+R_R48         N00121 N00109  220 TC=0,0 
+R_R49         N58881 N00109  220 TC=0,0 
+R_R50         0 N33100  910 TC=0,0 
+R_R51         N04319 0  910 TC=0,0 
+V_V4         N61265 0 DC 0Vdc AC 1Vac 
+L_L1         N61120 N00863  10T  
+C_C4         N61265 N61120  10T  TC=0,0 
+
+**** RESUMING sim_diagrama_bode.cir ****
+.END
+
+**** 11/21/25 19:46:28 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_diagrama_bode"  [ c:\orcad bun\prcef_tudora_ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_diagrama_bo
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_D3.model22    X_D6.model22    X_D7.model22    X_D8.model201   
+          IS    1.000000E-09    1.000000E-09    1.000000E-09   20.601000E-27 
+           N    1.55            1.55            1.55            2            
+          BV  120             120             120               5            
+         IBV    1               1               1               5.000000E-06 
+          RS     .5              .5              .5            20            
+          TT    5.000000E-09    5.000000E-09    5.000000E-09                 
+         CJO    1.850000E-12    1.850000E-12    1.850000E-12                 
+          VJ     .65             .65             .65                         
+           M     .18             .18             .18                         
+          EG    1.11            1.11            1.11                         
+
+
+               X_D9.model201   
+          IS   20.601000E-27 
+           N    2            
+          BV    5            
+         IBV    5.000000E-06 
+          RS   20            
+
+
+**** 11/21/25 19:46:28 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_diagrama_bode"  [ c:\orcad bun\prcef_tudora_ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_diagrama_bo
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QBC846B         QBC856B         
+               NPN             PNP             
+       LEVEL    1               1            
+          IS   18.220000E-15   20.140000E-15 
+          BF  324.4           315.3          
+          NF     .9932           .9974       
+         VAF   82              39.15         
+         IKF     .109            .079        
+         ISE  289.400000E-18    6.578000E-15 
+          NE    1.4             1.45         
+          BR    8.29            8.68         
+          NR     .9931           .9952       
+         VAR   17.9             9.5          
+         IKR     .09             .09         
+         ISC    9.982000E-12   16.330000E-15 
+          NC    1.763           1.15         
+         ISS    0               0            
+          RB   10              10            
+         RBM    5               5.000000E-06 
+         IRB    5.000000E-06    5.000000E-06 
+          RE     .649            .663        
+          RC     .7014           .718        
+         CJE   12.440000E-12   11.350000E-12 
+         VJE     .7579           .7071       
+         MJE     .3656           .3808       
+         CJC    3.347000E-12    6.395000E-12 
+         VJC     .5463           .4951       
+         MJC     .391            .44         
+        XCJC     .6193           .6288       
+         CJS    0               0            
+         VJS     .75             .75         
+         MJS     .333            .333        
+          FC     .979            .9059       
+          TF  490.800000E-12  654.600000E-12 
+         XTF    9.51            5.387        
+         VTF    2.927           6.245        
+         ITF     .3131           .2108       
+          TR   90.000000E-09   55.000000E-09 
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.2          
+           D     .87             .52         
+
+
+**** 11/21/25 19:46:28 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_diagrama_bode"  [ c:\orcad bun\prcef_tudora_ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_diagrama_bo
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00109)    5.0000 (N00121)    4.8850 (N00137)    4.2642 (N00192)    3.7701     
+
+(N00241)    -.6190 (N00254)    -.6194 (N00371)    -.6720 (N00387)   -4.2037     
+
+(N00781)   -4.8421 (N00839)   -5.0000 (N00863)-682.8E-06 (N01038)    -.0022     
+
+(N01185)     .6795 (N01402)    4.4219 (N02079)   -4.8546 (N02097)   -4.8856     
+
+(N02687)    2.1372 (N03010)   -2.1372 (N04319)    0.0000 (N05691)   -4.8411     
+
+(N33100)    0.0000 (N36421)    0.0000 (N42246)-440.8E-06 (N42250)    -.0011     
+
+(N58881)    4.8847 (N61120)-682.8E-06 (N61265)    0.0000 (N277870)    -.0018    
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -1.228E-02
+    V_V2        -1.336E-02
+    V_V4         0.000E+00
+
+    TOTAL POWER DISSIPATION   1.28E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 11/21/25 19:46:28 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_diagrama_bode"  [ c:\orcad bun\prcef_tudora_ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_diagrama_bo
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .27
+

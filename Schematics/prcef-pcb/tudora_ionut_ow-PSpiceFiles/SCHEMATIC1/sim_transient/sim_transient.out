@@ -1,0 +1,96 @@
+
+**** 11/29/25 13:20:40 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_transient"  [ c:\users\tudixlidia\desktop\aicierau\tudora_ionut_ow-pspicefiles\schematic1\sim_transient.
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "sim_transient.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tudora_ionut_ow-PSpiceFiles/TUDORA_IONUT_OW.lib" 
+.LIB "c:/users/tudixlidia/downloads/nss30101lt1g (2).lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bc846b.lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bc856b.lib" 
+.LIB "c:/users/tudixlidia/desktop/modele_a1_lib/bzx84c5v1.lib" 
+* From [PSPICE NETLIST] section of C:\Users\tudixlidia\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 50ms 0 1u 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TUDORA_IONUT_OW
+Q_Q1         N00192 N00137 N58881 QBC856B 
+Q_Q2         N00137 N00137 N00121 QBC856B 
+Q_Q3         N00192 N03665 N00241 QBC846B 
+Q_Q4         N00137 N00863 N00254 QBC846B 
+R_R3         N00241 N00371  100 TC=0,0 
+R_R4         N00371 N00254  100 TC=0,0 
+Q_Q5         N00387 N00387 N00781 QBC846B 
+Q_Q6         N00371 N00387 N05691 QBC846B 
+R_R5         0 N00387  3.9k TC=0,0 
+R_R6         N00839 N00781  150 TC=0,0 
+R_R7         N00839 N05691  150 TC=0,0 
+Q_Q7         N01185 N00192 N01402 QBC856B 
+C_C1         N00192 N01185  4.7p  TC=0,0 
+X_D3         N00109 N01402 awb1n4148 PARAMS:                
+Q_Q8         N00109 N01185 N01068 QBC846B 
+Q_Q9         N01068 N00387 N02097 QBC846B 
+Q_Q10         N01185 N00387 N02079 QBC846B 
+R_R11         N00839 N02097  22 TC=0,0 
+C_C2         0 N03665  2.2n  TC=0,0 
+X_R23         N36421 N36421 N33100 POT PARAMS: SET=0.25 VALUE=10k
+X_R24         0 0 N04319 POT PARAMS: SET=0.25 VALUE=10k
+X_D6         N01038 N01068 awb1n4148 PARAMS:                
+X_D7         N01068 N01038 awb1n4148 PARAMS:                
+C_C3         N01068 N36421  2.2n  TC=0,0 
+X_R27         0 0 N00863 POT PARAMS: SET=0.168 VALUE=10k
+R_R30         N42250 N277870  15k TC=0,0 
+R_R31         N277870 N01068  10k TC=0,0 
+R_R42         N421751 N42250  15k TC=0,0 
+R_R43         N64563 N421751  10k TC=0,0 
+R_R44         N00839 N02079  82 TC=0,0 
+R_R45         N00863 N01038  2.7k TC=0,0 
+R_R46         N00863 N01038  2.7k TC=0,0 
+R_R47         N01038 N01068  2.2k TC=0,0 
+R_R48         N00121 N00109  220 TC=0,0 
+R_R49         N58881 N00109  220 TC=0,0 
+R_R50         N03665 N33100  910 TC=0,0 
+R_R51         N04319 N03665  910 TC=0,0 
+R_R18         0 N63568  1k TC=0,0 
+R_R14         0 N63568  1k TC=0,0 
+X_D8         N00109 N63568 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+R_R17         0 N64030  1k TC=0,0 
+X_D9         N64030 N00839 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+R_R16         0 N64030  1k TC=0,0 
+
+**** RESUMING sim_transient.cir ****
+.END
+
+
+WARNING(ORPSIM-15246): Library index file nomd.ind does not have the correct format
+
+INFO(ORPSIM-15422): Making new index file nomd.ind for library file nomd.lib.
+
+Index has 34104 entries from 205 file(s).
+
+ERROR(ORPSIM-15141): Less than 2 connections at node N64563.
+

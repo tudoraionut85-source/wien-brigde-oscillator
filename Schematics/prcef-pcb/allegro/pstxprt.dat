@@ -1,0 +1,470 @@
+FILE_TYPE = EXPANDEDPARTLIST;
+{ Using PSTWRITER 17.2.0 d001Dec-13-2025 at 14:20:08 }
+DIRECTIVES
+ PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
+ ROOT_DRAWING='TUDORA_IONUT_OW';
+ POST_TIME='Jul 30 2017 03:29:02';
+ SOURCE_TOOL='CAPTURE_WRITER';
+END_DIRECTIVES;
+
+PART_NAME
+ C1 'C_SMC0805_4.7P':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS1275@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins1275@analog.\c.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins1275@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C2 'C_SMC0805_2.2N':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS3799@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins3799@analog.\c.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins3799@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ C3 'C_SMC0805_2.2N':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS7880@ANALOG.C.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins7880@analog.\c.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins7880@analog.\c.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D3 '1N4148_12_SMD080512_1N4148':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS1444@TUDORA_IONUT_OW.1N4148_12.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins1444@tudora_ionut_ow.\1n4148_12.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins1444@tudora_ionut_ow.\1n4148_12.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D6 '1N4148_12_SMD080512_1N4148':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS6313@TUDORA_IONUT_OW.1N4148_12.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins6313@tudora_ionut_ow.\1n4148_12.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins6313@tudora_ionut_ow.\1n4148_12.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D7 '1N4148_12_SMD080512_1N4148':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS6372@TUDORA_IONUT_OW.1N4148_12.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins6372@tudora_ionut_ow.\1n4148_12.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins6372@tudora_ionut_ow.\1n4148_12.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D8 'LED_14_SMD080512_LED_5V':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS63544@TUDORA_IONUT_OW.LED_14.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins63544@tudora_ionut_ow.\led_14.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins63544@tudora_ionut_ow.\led_14.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ D9 'LED_13_SMD080512_LED_5V':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS64006@TUDORA_IONUT_OW.LED_13.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins64006@tudora_ionut_ow.\led_13.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins64006@tudora_ionut_ow.\led_13.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J1 'CON2_SMR2512_CON2':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS63259@CONNECTOR.CON2.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins63259@connector.\con2.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins63259@connector.\con2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J2 'CON2_SMR2512_CON2':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS64280@CONNECTOR.CON2.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins64280@connector.\con2.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins64280@connector.\con2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ J3 'CON2_SMR2512_CON2':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS80546@CONNECTOR.CON2.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins80546@connector.\con2.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins80546@connector.\con2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q1 'QBC856B_TO236_QBC856B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS28@BC856B.QBC856B.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins28@bc856b.\qbc856b.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins28@bc856b.\qbc856b.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q10 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS1946@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins1946@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins1946@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q2 'QBC856B_TO236_QBC856B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS46@BC856B.QBC856B.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins46@bc856b.\qbc856b.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins46@bc856b.\qbc856b.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q3 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS156@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins156@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins156@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q4 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS174@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins174@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins174@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q5 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS271@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins271@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins271@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q6 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS301@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins301@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins301@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q7 'QBC856B_2_TO236_QBC856B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS1111@TUDORA_IONUT_OW.QBC856B_2.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins1111@tudora_ionut_ow.\qbc856b_2.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins1111@tudora_ionut_ow.\qbc856b_2.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q8 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS1493@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins1493@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins1493@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ Q9 'QBC846B_3_TO236_QBC846B':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS1916@TUDORA_IONUT_OW.QBC846B_3.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins1916@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins1916@tudora_ionut_ow.\qbc846b_3.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R11 'R_SMR0805_22':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS2039@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins2039@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins2039@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R14 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS63594@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins63594@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins63594@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R16 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS64054@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins64054@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins64054@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R17 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS64074@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins64074@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins64074@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R18 'R_SMR0805_1K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS63616@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins63616@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins63616@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R23 'POT_4_TS53YL_10K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS3930@TUDORA_IONUT_OW.POT_4.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins3930@tudora_ionut_ow.\pot_4.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins3930@tudora_ionut_ow.\pot_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R24 'POT_4_TS53YL_10K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS4297@TUDORA_IONUT_OW.POT_4.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins4297@tudora_ionut_ow.\pot_4.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins4297@tudora_ionut_ow.\pot_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R27 'POT_4_TS53YL_10K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS15078@TUDORA_IONUT_OW.POT_4.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins15078@tudora_ionut_ow.\pot_4.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins15078@tudora_ionut_ow.\pot_4.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R3 'R_SMR0805_100':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS209@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins209@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins209@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R30 'R_SMR0805_15K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS27777@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins27777@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins27777@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R31 'R_SMR0805_10K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS29409@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins29409@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins29409@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R4 'R_SMR0805_100':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS225@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins225@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins225@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R42 'R_SMR0805_15K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS42165@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins42165@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins42165@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R43 'R_SMR0805_10K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS42196@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins42196@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins42196@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R44 'R_SMR0805_82':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS57650@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins57650@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins57650@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R45 'R_SMR0805_2.7K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS57771@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins57771@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins57771@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R46 'R_SMR0805_2.7K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS57795@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins57795@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins57795@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R47 'R_SMR0805_2.2K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS58622@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins58622@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins58622@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R48 'R_SMR0805_220':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS58833@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins58833@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins58833@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R49 'R_SMR0805_220':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS58849@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins58849@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins58849@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R5 'R_SMR0805_3.9K':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS451@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins451@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins451@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R50 'R_SMR0805_910':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS59079@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins59079@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins59079@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R51 'R_SMR0805_910':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS59099@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins59099@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins59099@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R6 'R_SMR0805_150':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS794@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins794@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins794@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+PART_NAME
+ R7 'R_SMR0805_150':;
+
+SECTION_NUMBER 1
+ '@TUDORA_IONUT_OW.SCHEMATIC1(SCH_1):INS821@ANALOG.R.NORMAL(CHIPS)':
+ C_PATH='@tudora_ionut_ow.schematic1(sch_1):ins821@analog.\r.normal\(chips)',
+ P_PATH='@tudora_ionut_ow.schematic1(sch_1):page_ins821@analog.\r.normal\(chips)',
+ PRIM_FILE='.\pstchip.dat',
+ SECTION='';
+
+END.

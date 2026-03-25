@@ -1,0 +1,193 @@
+
+**** 11/15/25 19:03:21 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim2"  [ C:\Users\tudixlidia\Desktop\Schematics\tudora_ionut_ow-pspicefiles\schematic1\sim2.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "sim2.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "C:/../users/tudixlidia/downloads/nss30101lt1g (2).lib" 
+.LIB "C:/../users/tudixlidia/desktop/modele_a1_lib/bc846b.lib" 
+.LIB "C:/../users/tudixlidia/desktop/modele_a1_lib/bc856b.lib" 
+.LIB "C:/../users/tudixlidia/desktop/modele_a1_lib/bzx84c5v1.lib" 
+* From [PSPICE NETLIST] section of C:\Users\tudixlidia\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice/16.6.0/PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 5ms 0 SKIPBP 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TUDORA_IONUT_OW
+Q_Q1         N00192 N00137 N000401 QBC856B 
+Q_Q2         N00137 N00137 N00121 QBC856B 
+R_R1         N000401 N000830  100 TC=0,0 
+R_R2         N00121 N06655  100 TC=0,0 
+Q_Q3         N00192 N03631 N00241 QBC846B 
+Q_Q4         N00137 N00863 N00254 QBC846B 
+R_R3         N00241 N00371  100 TC=0,0 
+R_R4         N00371 N00254  100 TC=0,0 
+Q_Q5         N00387 N00387 N00781 QBC846B 
+Q_Q6         N00371 N00387 N05691 QBC846B 
+R_R5         0 N00387  3.9k TC=0,0 
+R_R6         N00839 N00781  150 TC=0,0 
+R_R7         N00839 N05691  150 TC=0,0 
+R_R9         N00863 N009410  1k TC=0,0 
+R_R10         N01038 N41098  2.2k TC=0,0 
+Q_Q7         N01185 N00192 N01402 QBC856B 
+C_C1         N00192 N01185  100p  TC=0,0 
+X_D3         N00109 N01402 awb1n4148 PARAMS:                
+Q_Q8         N00109 N01185 N01068 QBC846B 
+Q_Q9         N01068 N00387 N02097 QBC846B 
+Q_Q10         N01185 N00387 N02079 QBC846B 
+R_R11         N00839 N02097  22 TC=0,0 
+V_V1         N00109 0 5
+V_V2         0 N00839 5
+R_R14         0 N02687  1.8k TC=0,0 
+R_R16         0 N03010  1.8k TC=0,0 
+R_R17         0 N03010  1.8k TC=0,0 
+R_R18         0 N02687  1.8k TC=0,0 
+C_C2         0 N03631  1n  TC=0,0 
+X_R23         N36421 N36421 N33100 POT PARAMS: SET=0.5 VALUE=10k
+X_R24         0 0 N04319 POT PARAMS: SET=0.5 VALUE=10k
+X_D6         N01038 N01068 awb1n4148 PARAMS:                
+X_D7         N01068 N01038 awb1n4148 PARAMS:                
+R_R25         N000830 N00109  100 TC=0,0 
+R_R26         N06655 N00109  100 TC=0,0 
+C_C3         N01068 N36421  1n  TC=0,0 
+X_R27         0 0 N00863 POT PARAMS: SET=0.16 VALUE=10k
+R_R30         N42250 N277870  15k TC=0,0 
+R_R31         N277870 N01068  10k TC=0,0 
+R_R32         N33402 N33100  1k TC=0,0 
+R_R33         N04319 N330590  1k TC=0,0 
+R_R34         N330590 N03631  910 TC=0,0 
+R_R35         N33402 N03631  910 TC=0,0 
+R_R37         N41098 N01068  100 TC=0,0 
+R_R38         N009410 N415190  100 TC=0,0 
+R_R39         N415190 N01038  100 TC=0,0 
+R_R40         N00839 N02079  150 TC=0,0 
+R_R41         N00839 N02079  150 TC=0,0 
+R_R42         N42246 N42250  15k TC=0,0 
+R_R43         0 N42246  10k TC=0,0 
+D_D9         N03010 N00839 BZX84-C5V1 
+
+**** RESUMING sim2.cir ****
+.END
+
+**** 11/15/25 19:03:21 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim2"  [ C:\Users\tudixlidia\Desktop\Schematics\tudora_ionut_ow-pspicefiles\schematic1\sim2.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               BZX84-C5V1      X_D3.model22    X_D6.model22    X_D7.model22    
+          IS    2.666500E-18    1.000000E-09    1.000000E-09    1.000000E-09 
+           N     .82284         1.55            1.55            1.55         
+         ISR  150.400000E-12                                                 
+         IKF     .01176                                                      
+          BV    5.176         120             120             120            
+         IBV     .10454         1               1               1            
+          RS     .51617          .5              .5              .5          
+          TT   43.858000E-09    5.000000E-09    5.000000E-09    5.000000E-09 
+         CJO  232.290000E-12    1.850000E-12    1.850000E-12    1.850000E-12 
+          VJ     .79587          .65             .65             .65         
+           M     .35004          .18             .18             .18         
+
+
+**** 11/15/25 19:03:21 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim2"  [ C:\Users\tudixlidia\Desktop\Schematics\tudora_ionut_ow-pspicefiles\schematic1\sim2.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QBC846B         QBC856B         
+               NPN             PNP             
+       LEVEL    1               1            
+          IS   18.220000E-15   20.140000E-15 
+          BF  324.4           315.3          
+          NF     .9932           .9974       
+         VAF   82              39.15         
+         IKF     .109            .079        
+         ISE  289.400000E-18    6.578000E-15 
+          NE    1.4             1.45         
+          BR    8.29            8.68         
+          NR     .9931           .9952       
+         VAR   17.9             9.5          
+         IKR     .09             .09         
+         ISC    9.982000E-12   16.330000E-15 
+          NC    1.763           1.15         
+         ISS    0               0            
+          RB   10              10            
+         RBM    5               5.000000E-06 
+         IRB    5.000000E-06    5.000000E-06 
+          RE     .649            .663        
+          RC     .7014           .718        
+         CJE   12.440000E-12   11.350000E-12 
+         VJE     .7579           .7071       
+         MJE     .3656           .3808       
+         CJC    3.347000E-12    6.395000E-12 
+         VJC     .5463           .4951       
+         MJC     .391            .44         
+        XCJC     .6193           .6288       
+         CJS    0               0            
+         VJS     .75             .75         
+         MJS     .333            .333        
+          FC     .979            .9059       
+          TF  490.800000E-12  654.600000E-12 
+         XTF    9.51            5.387        
+         VTF    2.927           6.245        
+         ITF     .3131           .2108       
+          TR   90.000000E-09   55.000000E-09 
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.2          
+           D     .87             .52         
+
+
+
+          JOB CONCLUDED
+
+**** 11/15/25 19:03:21 ****** PSpice Lite (October 2012) ****** ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim2"  [ C:\Users\tudixlidia\Desktop\Schematics\tudora_ionut_ow-pspicefiles\schematic1\sim2.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .39
+

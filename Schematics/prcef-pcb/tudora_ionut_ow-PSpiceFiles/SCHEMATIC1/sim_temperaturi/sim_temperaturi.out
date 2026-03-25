@@ -1,0 +1,382 @@
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "sim_temperaturi.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tudora_ionut_ow-PSpiceFiles/TUDORA_IONUT_OW.lib" 
+.LIB "C:/users/tudixlidia/downloads/nss30101lt1g (2).lib" 
+.LIB "C:/users/tudixlidia/desktop/modele_a1_lib/bc846b.lib" 
+.LIB "C:/users/tudixlidia/desktop/modele_a1_lib/bc856b.lib" 
+.LIB "C:/users/tudixlidia/desktop/modele_a1_lib/bzx84c5v1.lib" 
+* From [PSPICE NETLIST] section of C:\Users\tudixlidia\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 5ms 0 1u SKIPBP 
+.TEMP -20 25 100
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TUDORA_IONUT_OW
+Q_Q1         N00192 N00137 N000401 QBC856B 
+Q_Q2         N00137 N00137 N00121 QBC856B 
+R_R1         N000401 N000830  100 TC=0,0 
+R_R2         N00121 N06655  100 TC=0,0 
+Q_Q3         N00192 N03665 N00241 QBC846B 
+Q_Q4         N00137 N00863 N00254 QBC846B 
+R_R3         N00241 N00371  100 TC=0,0 
+R_R4         N00371 N00254  100 TC=0,0 
+Q_Q5         N00387 N00387 N00781 QBC846B 
+Q_Q6         N00371 N00387 N05691 QBC846B 
+R_R5         0 N00387  3.9k TC=0,0 
+R_R6         N00839 N00781  150 TC=0,0 
+R_R7         N00839 N05691  150 TC=0,0 
+R_R9         N00863 N009410  1k TC=0,0 
+R_R10         N01038 N41098  2.2k TC=0,0 
+Q_Q7         N01185 N00192 N01402 QBC856B 
+C_C1         N00192 N01185  100p  TC=0,0 
+X_D3         N00109 N01402 awb1n4148 PARAMS:                
+Q_Q8         N00109 N01185 N01068 QBC846B 
+Q_Q9         N01068 N00387 N02097 QBC846B 
+Q_Q10         N01185 N00387 N02079 QBC846B 
+R_R11         N00839 N02097  22 TC=0,0 
+V_V1         N00109 0 5
+V_V2         0 N00839 5
+R_R14         0 N02687  1k TC=0,0 
+R_R16         0 N03010  1k TC=0,0 
+R_R17         0 N03010  1k TC=0,0 
+R_R18         0 N02687  1k TC=0,0 
+C_C2         0 N03665  1n  TC=0,0 
+X_R23         N36421 N36421 N33100 POT PARAMS: SET=0.5 VALUE=10k
+X_R24         0 0 N04319 POT PARAMS: SET=0.5 VALUE=10k
+X_D6         N01038 N01068 awb1n4148 PARAMS:                
+X_D7         N01068 N01038 awb1n4148 PARAMS:                
+R_R25         N000830 N00109  100 TC=0,0 
+R_R26         N06655 N00109  100 TC=0,0 
+C_C3         N01068 N36421  1n  TC=0,0 
+X_R27         0 0 N00863 POT PARAMS: SET=0.16 VALUE=10k
+R_R30         N42250 N277870  15k TC=0,0 
+R_R31         N277870 N01068  10k TC=0,0 
+R_R32         N33402 N33100  1k TC=0,0 
+R_R33         N04319 N330590  1k TC=0,0 
+R_R34         N330590 N03665  910 TC=0,0 
+R_R35         N33402 N03665  910 TC=0,0 
+R_R37         N41098 N01068  100 TC=0,0 
+R_R38         N009410 N415190  100 TC=0,0 
+R_R39         N415190 N01038  100 TC=0,0 
+R_R40         N00839 N02079  150 TC=0,0 
+R_R41         N00839 N02079  150 TC=0,0 
+R_R42         N42246 N42250  15k TC=0,0 
+R_R43         0 N42246  10k TC=0,0 
+X_D8         N00109 N02687 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+X_D9         N03010 N00839 LED PARAMS: IS=2.0601e-026 RS=20  BV=5 IBV=5e-6     
++     
+
+**** RESUMING sim_temperaturi.cir ****
+.END
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_D3.model22    X_D6.model22    X_D7.model22    X_D8.model201   
+          IS    1.000000E-09    1.000000E-09    1.000000E-09   20.601000E-27 
+           N    1.55            1.55            1.55            2            
+          BV  120             120             120               5            
+         IBV    1               1               1               5.000000E-06 
+          RS     .5              .5              .5            20            
+          TT    5.000000E-09    5.000000E-09    5.000000E-09                 
+         CJO    1.850000E-12    1.850000E-12    1.850000E-12                 
+          VJ     .65             .65             .65                         
+           M     .18             .18             .18                         
+          EG    1.11            1.11            1.11                         
+
+
+               X_D9.model201   
+          IS   20.601000E-27 
+           N    2            
+          BV    5            
+         IBV    5.000000E-06 
+          RS   20            
+
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               QBC846B         QBC856B         
+               NPN             PNP             
+       LEVEL    1               1            
+          IS   18.220000E-15   20.140000E-15 
+          BF  324.4           315.3          
+          NF     .9932           .9974       
+         VAF   82              39.15         
+         IKF     .109            .079        
+         ISE  289.400000E-18    6.578000E-15 
+          NE    1.4             1.45         
+          BR    8.29            8.68         
+          NR     .9931           .9952       
+         VAR   17.9             9.5          
+         IKR     .09             .09         
+         ISC    9.982000E-12   16.330000E-15 
+          NC    1.763           1.15         
+         ISS    0               0            
+          RB   10              10            
+         RBM    5               5.000000E-06 
+         IRB    5.000000E-06    5.000000E-06 
+          RE     .649            .663        
+          RC     .7014           .718        
+         CJE   12.440000E-12   11.350000E-12 
+         VJE     .7579           .7071       
+         MJE     .3656           .3808       
+         CJC    3.347000E-12    6.395000E-12 
+         VJC     .5463           .4951       
+         MJC     .391            .44         
+        XCJC     .6193           .6288       
+         CJS    0               0            
+         VJS     .75             .75         
+         MJS     .333            .333        
+          FC     .979            .9059       
+          TF  490.800000E-12  654.600000E-12 
+         XTF    9.51            5.387        
+         VTF    2.927           6.245        
+         ITF     .3131           .2108       
+          TR   90.000000E-09   55.000000E-09 
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.2          
+           D     .87             .52         
+
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     TEMPERATURE-ADJUSTED VALUES      TEMPERATURE =  -20.000 DEG C
+
+
+******************************************************************************
+
+
+
+
+ **** DIODE MODEL PARAMETERS
+
+                X_D3.model22   X_D6.model22   X_D7.model22  
+
+         IS        4.210E-12      4.210E-12      4.210E-12  
+         VJ        7.458E-01      7.458E-01      7.458E-01  
+        CJO        1.795E-12      1.795E-12      1.795E-12  
+         RS        5.000E-01      5.000E-01      5.000E-01  
+        IKF        0.000E+00      0.000E+00      0.000E+00  
+         BV        1.200E+02      1.200E+02      1.200E+02  
+
+                X_D8.model201  X_D9.model201                
+
+         IS        2.970E-28      2.970E-28  
+         VJ        1.041E+00      1.041E+00  
+        CJO        0.000E+00      0.000E+00  
+         RS        2.000E+01      2.000E+01  
+        IKF        0.000E+00      0.000E+00  
+         BV        5.000E+00      5.000E+00  
+
+
+ **** BJT MODEL PARAMETERS
+
+                   QBC856B        QBC846B                   
+
+         BF        3.153E+02      3.244E+02  
+        ISE        1.899E-17      6.781E-19  
+        VJE        7.940E-01      8.368E-01  
+        CJE        1.074E-11      1.188E-11  
+         RE        6.630E-01      6.490E-01  
+         RB        1.000E+01      1.000E+01  
+         BR        8.680E+00      8.290E+00  
+        ISC        1.026E-17      8.139E-14  
+        VJC        6.152E-01      6.584E-01  
+        CJC        5.660E-12      3.054E-12  
+         RC        7.180E-01      7.014E-01  
+        RBM        5.000E-06      5.000E+00  
+         IS        4.186E-18      3.787E-18  
+        ISS        0.000E+00      0.000E+00  
+        VJS        8.302E-01      8.302E-01  
+        CJS        0.000E+00      0.000E+00  
+      GAMMA        1.000E-11      1.000E-11  
+        RCO        0.000E+00      0.000E+00  
+         VO        1.000E+01      1.000E+01  
+
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     TEMPERATURE-ADJUSTED VALUES      TEMPERATURE =   25.000 DEG C
+
+
+******************************************************************************
+
+
+
+
+ **** DIODE MODEL PARAMETERS
+
+                X_D3.model22   X_D6.model22   X_D7.model22  
+
+         IS        8.198E-10      8.198E-10      8.198E-10  
+         VJ        6.541E-01      6.541E-01      6.541E-01  
+        CJO        1.848E-12      1.848E-12      1.848E-12  
+         RS        5.000E-01      5.000E-01      5.000E-01  
+        IKF        0.000E+00      0.000E+00      0.000E+00  
+         BV        1.200E+02      1.200E+02      1.200E+02  
+
+                X_D8.model201  X_D9.model201                
+
+         IS        1.766E-26      1.766E-26  
+         VJ        1.002E+00      1.002E+00  
+        CJO        0.000E+00      0.000E+00  
+         RS        2.000E+01      2.000E+01  
+        IKF        0.000E+00      0.000E+00  
+         BV        5.000E+00      5.000E+00  
+
+
+ **** BJT MODEL PARAMETERS
+
+                   QBC856B        QBC846B                   
+
+         BF        3.153E+02      3.244E+02  
+        ISE        5.319E-15      2.323E-16  
+        VJE        7.109E-01      7.613E-01  
+        CJE        1.132E-11      1.242E-11  
+         RE        6.630E-01      6.490E-01  
+         RB        1.000E+01      1.000E+01  
+         BR        8.680E+00      8.290E+00  
+        ISC        1.249E-14      8.382E-12  
+        VJC        5.003E-01      5.511E-01  
+        CJC        6.363E-12      3.334E-12  
+         RC        7.180E-01      7.014E-01  
+        RBM        5.000E-06      5.000E+00  
+         IS        1.480E-14      1.339E-14  
+        ISS        0.000E+00      0.000E+00  
+        VJS        7.535E-01      7.535E-01  
+        CJS        0.000E+00      0.000E+00  
+      GAMMA        1.000E-11      1.000E-11  
+        RCO        0.000E+00      0.000E+00  
+         VO        1.000E+01      1.000E+01  
+
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     TEMPERATURE-ADJUSTED VALUES      TEMPERATURE =  100.000 DEG C
+
+
+******************************************************************************
+
+
+
+
+ **** DIODE MODEL PARAMETERS
+
+                X_D3.model22   X_D6.model22   X_D7.model22  
+
+         IS        3.431E-07      3.431E-07      3.431E-07  
+         VJ        4.948E-01      4.948E-01      4.948E-01  
+        CJO        1.939E-12      1.939E-12      1.939E-12  
+         RS        5.000E-01      5.000E-01      5.000E-01  
+        IKF        0.000E+00      0.000E+00      0.000E+00  
+         BV        1.200E+02      1.200E+02      1.200E+02  
+
+                X_D8.model201  X_D9.model201                
+
+         IS        1.900E-24      1.900E-24  
+         VJ        9.299E-01      9.299E-01  
+        CJO        0.000E+00      0.000E+00  
+         RS        2.000E+01      2.000E+01  
+        IKF        0.000E+00      0.000E+00  
+         BV        5.000E+00      5.000E+00  
+
+
+ **** BJT MODEL PARAMETERS
+
+                   QBC856B        QBC846B                   
+
+         BF        3.153E+02      3.244E+02  
+        ISE        3.376E-12      1.856E-13  
+        VJE        5.658E-01      6.289E-01  
+        CJE        1.234E-11      1.335E-11  
+         RE        6.630E-01      6.490E-01  
+         RB        1.000E+01      1.000E+01  
+         BR        8.680E+00      8.290E+00  
+        ISC        4.269E-11      1.692E-09  
+        VJC        3.022E-01      3.659E-01  
+        CJC        7.573E-12      3.817E-12  
+         RC        7.180E-01      7.014E-01  
+        RBM        5.000E-06      5.000E+00  
+         IS        1.714E-10      1.550E-10  
+        ISS        0.000E+00      0.000E+00  
+        VJS        6.191E-01      6.191E-01  
+        CJS        0.000E+00      0.000E+00  
+      GAMMA        1.000E-11      1.000E-11  
+        RCO        0.000E+00      0.000E+00  
+         VO        1.000E+01      1.000E+01  
+
+
+
+          JOB CONCLUDED
+
+**** 11/16/25 00:09:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-sim_temperaturi"  [ C:\Orcad BUN\PrCEF_Tudora_Ionut\tudora_ionut_ow-pspicefiles\schematic1\sim_temperaturi.s
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        3.69
+
